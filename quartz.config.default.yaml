@@ -5,7 +5,9 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: umami
+    host: https://stats.ruicoelho.dev
+    websiteId: ae901b13-9c8d-40a8-9376-5c6c1ca71e20
   locale: en-US
   baseUrl: k8s-autoscaling.ruicoelho.dev
   ignorePatterns:

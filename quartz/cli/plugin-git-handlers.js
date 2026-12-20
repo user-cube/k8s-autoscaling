@@ -848,6 +848,7 @@ export async function handlePluginInstallUnified({
             )
             const branchArg = entry.ref ? ` --branch ${entry.ref}` : ""
             await execAsync(`git clone --depth 1${branchArg} "${entry.resolved}" "${pluginDir}"`)
+            await execAsync(`git fetch --depth 1 origin ${entry.commit}`, { cwd: pluginDir })
             await execAsync(`git checkout ${entry.commit}`, { cwd: pluginDir })
           }
           console.log(styleText("green", `✓ ${name} restored`))
