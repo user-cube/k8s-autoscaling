@@ -1,10 +1,13 @@
 # Kubernetes Autoscaling Notes
 
+> [!IMPORTANT]
+> **These notes have moved to [notes.ruicoelho.dev/kubernetes-autoscaling](https://notes.ruicoelho.dev/kubernetes-autoscaling/).**
+> This repository is no longer updated. The notes are now in [user-cube/notes](https://github.com/user-cube/notes): to report a mistake or suggest a change, use that repository.
+
 Study notes on Kubernetes autoscaling — from pod-level scaling (HPA, VPA) to
 cluster-level node provisioning (Cluster Autoscaler) and event-driven scaling (KEDA).
 
-Published at **[k8s-autoscaling.ruicoelho.dev](https://k8s-autoscaling.ruicoelho.dev)**,
-built with [Quartz](https://quartz.jzhao.xyz) and deployed to GitHub Pages on every push to `main`.
+Built with [Quartz](https://quartz.jzhao.xyz).
 
 ## Contents
 
@@ -38,12 +41,6 @@ The site is served at `http://localhost:8080`.
 | `npx quartz build --serve` | Build and serve with live reload |
 | `npm run check` | Type-check and verify formatting |
 | `npm run format` | Format everything with Prettier |
-
-## Contributing
-
-Corrections and additions are welcome — open an issue or a pull request.
-Keep new pages inside the numbered section folders and follow the existing
-front matter (`title`, `description`).
 
 ## License
 
